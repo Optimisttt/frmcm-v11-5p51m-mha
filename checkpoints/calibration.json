@@ -1,0 +1,99 @@
+{
+  "points": [
+    {
+      "ebno_db": 0,
+      "frames": 4096,
+      "complex_coefficient_mse": 0.0012415730183766712,
+      "nmse": 0.0012415924153543585,
+      "nmse_db": -29.060209490979766,
+      "ls_nmse_db": -15.789243679750077
+    },
+    {
+      "ebno_db": 2,
+      "frames": 4096,
+      "complex_coefficient_mse": 0.000703982579787927,
+      "nmse": 0.0007039935780411029,
+      "nmse_db": -31.524313025539573,
+      "ls_nmse_db": -17.791373421043968
+    },
+    {
+      "ebno_db": 4,
+      "frames": 4096,
+      "complex_coefficient_mse": 0.0004572619828173802,
+      "nmse": 0.0004572691265780344,
+      "nmse_db": -33.39828119873256,
+      "ls_nmse_db": -19.78510838371184
+    },
+    {
+      "ebno_db": 6,
+      "frames": 4096,
+      "complex_coefficient_mse": 0.00030499973508995025,
+      "nmse": 0.00030500450007192766,
+      "nmse_db": -35.15693752974562,
+      "ls_nmse_db": -21.780533258675288
+    },
+    {
+      "ebno_db": 8,
+      "frames": 4096,
+      "complex_coefficient_mse": 0.00020399585496523373,
+      "nmse": 0.00020399904197315716,
+      "nmse_db": -36.90371872116985,
+      "ls_nmse_db": -23.765324410444023
+    },
+    {
+      "ebno_db": 10,
+      "frames": 4096,
+      "complex_coefficient_mse": 0.00013829088226581613,
+      "nmse": 0.00013829304277117343,
+      "nmse_db": -38.59199667772755,
+      "ls_nmse_db": -25.748595945153685
+    },
+    {
+      "ebno_db": 12,
+      "frames": 4096,
+      "complex_coefficient_mse": 9.614210977729054e-05,
+      "nmse": 9.614361179636681e-05,
+      "nmse_db": -40.17079566898778,
+      "ls_nmse_db": -27.721178743781998
+    },
+    {
+      "ebno_db": 14,
+      "frames": 4096,
+      "complex_coefficient_mse": 6.857161594477171e-05,
+      "nmse": 6.857268723263379e-05,
+      "nmse_db": -41.63848831029931,
+      "ls_nmse_db": -29.68248526976449
+    },
+    {
+      "ebno_db": 16,
+      "frames": 4096,
+      "complex_coefficient_mse": 5.0846545872489165e-05,
+      "nmse": 5.0847340243260096e-05,
+      "nmse_db": -42.93731759513825,
+      "ls_nmse_db": -31.61471720073751
+    },
+    {
+      "ebno_db": 18,
+      "frames": 4096,
+      "complex_coefficient_mse": 3.9415753382768125e-05,
+      "nmse": 3.94163691713505e-05,
+      "nmse_db": -44.04323383138019,
+      "ls_nmse_db": -33.513321093196694
+    },
+    {
+      "ebno_db": 20,
+      "frames": 4096,
+      "complex_coefficient_mse": 3.228658984187946e-05,
+      "nmse": 3.228709425221498e-05,
+      "nmse_db": -44.909710385075556,
+      "ls_nmse_db": -35.35729550158632
+    }
+  ],
+  "frmcm_checkpoint_sha256": "115e146f3e25d40c4d9ae9de92c9554ac617d4aa74643ae98e46e8b5b0dab526",
+  "frmcm_state_sha256": "06a517262e22a1dd6c737ab82ec00ef13c95165846239efa5c15c7856296e84a",
+  "split": "calibration",
+  "test_pool_opened": false,
+  "error_variance": "mean complex-coefficient residual MSE on 60 active bins",
+  "interpolation": "log-linear",
+  "seconds": 168.02798320003785
+}

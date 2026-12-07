@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "points_verified": 44,
+  "all_raw_error_counts_verified": true,
+  "adaptive_common_stopping_verified": true,
+  "frozen_artifact_hashes_verified": true,
+  "initialization_unchanged": true,
+  "source_train_validation_calibration_unchanged": true,
+  "final_test_pool_opened_after_freeze": true,
+  "e_drive_routing_passed": true
+}

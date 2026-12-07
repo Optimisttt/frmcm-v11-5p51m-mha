@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.pem
+*.copying
+*.writing*
+V10_Experiments/
+V11_Experiments/logs/
+V11_Experiments/runs/*
+!V11_Experiments/runs/strict_sionna64_retrain_20261110/

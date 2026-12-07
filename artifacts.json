@@ -1,0 +1,154 @@
+{
+  "architecture": "FRMCM-original-MHA-RFF-5p51M",
+  "parameters": 5510080,
+  "files": {
+    "checkpoints/backend_best.pt": {
+      "bytes": 426124,
+      "sha256": "f8e9c0f5cac4ae8b594bcb9365e5ee93973264d3d978e4c51ad8274713455e11"
+    },
+    "checkpoints/calibration.json": {
+      "bytes": 2994,
+      "sha256": "587ace1edff14ff0ac933deff6a38fa4634beaf452b2f8066f45f4fd1f674fe2"
+    },
+    "checkpoints/frmcm_5p51m_fp32_init.pt": {
+      "bytes": 22094166,
+      "sha256": "62c88b49a3e492e8b096708e0321d9f8aa3ab21c015de615a721ade53c6fa132"
+    },
+    "checkpoints/frmcm_5p51m_trained_fp32_state_dict.pt": {
+      "bytes": 22109846,
+      "sha256": "f90db5d351e355ecf30c297f6a500dd49f97a606934860f052813b9e805d1f3c"
+    },
+    "checkpoints/frmcm_best.pt": {
+      "bytes": 22113110,
+      "sha256": "115e146f3e25d40c4d9ae9de92c9554ac617d4aa74643ae98e46e8b5b0dab526"
+    },
+    "checkpoints/model_config.json": {
+      "bytes": 1202,
+      "sha256": "d126a1486d8311ce16780347dacd795384f20af9bc0122c8d77314a4e97c4b47"
+    },
+    "checkpoints/receiver_best.pt": {
+      "bytes": 75076,
+      "sha256": "362797602dfdae0976b6bc790183dfe5c1eaaa5d33c991377d9a1941fa9f3c2f"
+    },
+    "V11_Experiments/runs/strict_sionna64_retrain_20261110/data/calibration.npy": {
+      "bytes": 62914688,
+      "sha256": "1f84c29c1b5342205ddca336453053d6de7c04572c4356250039867e8aeb1103"
+    },
+    "V11_Experiments/runs/strict_sionna64_retrain_20261110/data/calibration_fingerprints.npy": {
+      "bytes": 1048704,
+      "sha256": "1727e10d77c27375acee93e18751ba7a06d25bb0cfbc14051b48bb21699ad043"
+    },
+    "V11_Experiments/runs/strict_sionna64_retrain_20261110/data/test.npy": {
+      "bytes": 393216128,
+      "sha256": "d11308d763d7855e9b66845b87370b10fcb0a4ef01880d32139819caa513da4e"
+    },
+    "V11_Experiments/runs/strict_sionna64_retrain_20261110/data/test_fingerprints.npy": {
+      "bytes": 6553728,
+      "sha256": "ae602061afd61926296478c1d504f0946e36b0a851dc7beedae68f4cfb636b56"
+    },
+    "V11_Experiments/runs/strict_sionna64_retrain_20261110/data/train.npy": {
+      "bytes": 1536000128,
+      "sha256": "ca7cc93beeb58c37bfc3a952769fd94909ad9c1e653c5f9023132d84a0df2cbb"
+    },
+    "V11_Experiments/runs/strict_sionna64_retrain_20261110/data/train_fingerprints.npy": {
+      "bytes": 25600128,
+      "sha256": "f21e9808dc09a182ca2c65c0f55dd949680e1d39878fb285bf25881225d82d05"
+    },
+    "V11_Experiments/runs/strict_sionna64_retrain_20261110/data/validation.npy": {
+      "bytes": 62914688,
+      "sha256": "236d27a993da96af1ff192c57a65e9bd2727d5e0385aec7a603d9c3a1a2e387c"
+    },
+    "V11_Experiments/runs/strict_sionna64_retrain_20261110/data/validation_fingerprints.npy": {
+      "bytes": 1048704,
+      "sha256": "38134304939ff1e71458cc350f4e931f92ea3fd5f06966cacda9960a4e8cdd3a"
+    },
+    "results/BER_BLER_TEST.png": {
+      "bytes": 243697,
+      "sha256": "a043c0f45f5779c32b33dc870b6410b3a9224638a4d08e9b8ffd1beea784b381"
+    },
+    "results/NMSE_TEST.png": {
+      "bytes": 110122,
+      "sha256": "e5c66d34f71bc5f799ca2b06d9c0e49b22d84ac6f187d1432e7471d0565bec77"
+    },
+    "results/REPORT.md": {
+      "bytes": 5053,
+      "sha256": "46b3ffee19de189e00585d4c18410736c84502bbc2873f423fd801daf67ff42f"
+    },
+    "results/stage1_complete.json": {
+      "bytes": 1708,
+      "sha256": "d17b6fbb4d63c44415a13af4f4129ea44c45055b2b686a1183fc1a9cb73940c0"
+    },
+    "results/stage2_complete.json": {
+      "bytes": 1709,
+      "sha256": "db7793483ee813340b08b472eb4e6b5df47379d9edd3cdaa174f1d3a6a45178b"
+    },
+    "results/stage3_complete.json": {
+      "bytes": 687,
+      "sha256": "3476f3440c8fbc6b8e552aa06eda9f7110cd1d85916cf6aa691d235c5a307382"
+    },
+    "results/test_errors_00db.npz": {
+      "bytes": 152433,
+      "sha256": "226c2d816713607ab143ab4a01cd923b36fe72169bedb19d352ca58750afd411"
+    },
+    "results/test_errors_02db.npz": {
+      "bytes": 150712,
+      "sha256": "e726e6d7451e2c31ad3b8940f7465ce13900e619c859465349fe9a9ccb4e7236"
+    },
+    "results/test_errors_04db.npz": {
+      "bytes": 147022,
+      "sha256": "2502f1167feec5873b3fb6d8fbf2bd0a24206617984606c33b362fabea3d65a0"
+    },
+    "results/test_errors_06db.npz": {
+      "bytes": 140784,
+      "sha256": "492961da2660728cb711108d62f685897120aa92575d1bd348e92558a47a6082"
+    },
+    "results/test_errors_08db.npz": {
+      "bytes": 132045,
+      "sha256": "8740092a2d640df9cda5c407844b1542b76e303fb3581f1b9fe07026733daba1"
+    },
+    "results/test_errors_10db.npz": {
+      "bytes": 121814,
+      "sha256": "bdbb895865a032430b4c7451842f23a15ce2a6fdd3e1ebbfe7eadff9617b2cc2"
+    },
+    "results/test_errors_12db.npz": {
+      "bytes": 111032,
+      "sha256": "4b6ebbff083136ea920b6b9b6ba816084f865e14565d8c3cf2cf6d427e75ba23"
+    },
+    "results/test_errors_14db.npz": {
+      "bytes": 101180,
+      "sha256": "b7512fd4c0ba4369bbfdfc7200c231ffc82ad9f3e29cfcc05834f03dd0e4043e"
+    },
+    "results/test_errors_16db.npz": {
+      "bytes": 108055,
+      "sha256": "01148c3543a01091f2967e11d08de0f36760a917cdc86e956e43e83e4f18c03b"
+    },
+    "results/test_errors_18db.npz": {
+      "bytes": 182078,
+      "sha256": "5a2a1659f3a3267e1b19189353b05dcea6cb342633ed1e0d5a2a100470daf31e"
+    },
+    "results/test_errors_20db.npz": {
+      "bytes": 322257,
+      "sha256": "3b332ac08fa0280caad0d8d629c3859c10e7be93397a274b3027a7333b45625a"
+    },
+    "results/test_points.csv": {
+      "bytes": 13259,
+      "sha256": "420ac9ef0dce19e7c8f01f88e6a175c88b2abeb578f8c81bd8dcdb50c7a38fba"
+    },
+    "results/test_results.json": {
+      "bytes": 56481,
+      "sha256": "69bac0d1e4026d099913bf0cca17b11e64748e16e96a21e0699db13a34608de1"
+    },
+    "results/TEST_VERIFICATION.json": {
+      "bytes": 358,
+      "sha256": "12d65f9f1c8e0b6c4b0e784217f0a1d1f951924c648000c8eceff26d7f9aed38"
+    },
+    "results/TRAINING_CURVES.png": {
+      "bytes": 200610,
+      "sha256": "cc6d9ee69db5582cea1f388ca45a5df2b61a4a6a1c4dde0ade00d21e5f17fb7d"
+    },
+    "results/TRAINING_VERIFICATION.json": {
+      "bytes": 679,
+      "sha256": "63c5e26cffd0a1d97cc12a72c4aa71f7d5fd9f8948572b6fd5bf2f54e6639518"
+    }
+  }
+}
