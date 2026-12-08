@@ -1,0 +1,18 @@
+{
+  "trained_steps": 8000,
+  "selected_step": 8000,
+  "selection_mean_bce": 0.25024399183414603,
+  "backend_checkpoint_sha256": "85a2b46947eef2a180a78052bfe9e52065b8033b35081bb69c857d47fa07248f",
+  "frozen_states": {
+    "frmcm": "6ec4667fe7cb8ffa5e7ea691b4d6638610573dea4b12ca3c91e443b429e160b3",
+    "receiver": "88551008fa66c4240c379d3a29fd5229f5cbf2f00f02b5cb3b38eab5fba9a9bc"
+  },
+  "backend_state_sha256": "0139dd5d79a24567d7f405702e85cf95ab97bbd2cd665c63d39d7604610d7f6f",
+  "test_pool_opened": false,
+  "teacher_used": false,
+  "resources": {
+    "ram_available_gib": 0.6330757141113281,
+    "process_rss_mib": 1100.9921875,
+    "cuda_peak_mib": 523.35693359375
+  }
+}

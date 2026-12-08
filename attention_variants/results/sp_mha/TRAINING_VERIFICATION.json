@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "complete_training_steps_verified": {
+    "stage1_train.csv": {
+      "rows": 6000,
+      "first_step": 1,
+      "last_step": 6000
+    },
+    "stage2_train.csv": {
+      "rows": 8000,
+      "first_step": 1,
+      "last_step": 8000
+    },
+    "training.csv": {
+      "rows": 8000,
+      "first_step": 1,
+      "last_step": 8000
+    }
+  },
+  "all_validation_minima_verified": true,
+  "independent_calibration_4096_frames_each_11_points": true,
+  "frozen_frontend_and_constellation_verified": true,
+  "teacher_used": false,
+  "quantization": false,
+  "original_sources_and_training_data_unchanged": true,
+  "test_pool_opened": false
+}

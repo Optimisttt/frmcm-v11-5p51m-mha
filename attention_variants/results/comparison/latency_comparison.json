@@ -1,0 +1,3455 @@
+{
+  "summary": [
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "median_batch_ms": 14.669449999928474,
+      "p95_batch_ms": 16.602210060227662
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "median_batch_ms": 15.83679998293519,
+      "p95_batch_ms": 17.63775493018329
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "median_batch_ms": 15.451850020326674,
+      "p95_batch_ms": 16.881830105558038
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "median_batch_ms": 28.076999995391816,
+      "p95_batch_ms": 29.37794491299428
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "median_batch_ms": 26.413050014525652,
+      "p95_batch_ms": 28.33612497197464
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "median_batch_ms": 25.682250037789345,
+      "p95_batch_ms": 27.236300020013005
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "median_batch_ms": 20.950499980244786,
+      "p95_batch_ms": 22.977615037234496
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "median_batch_ms": 22.11055002408102,
+      "p95_batch_ms": 25.030294980388135
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "median_batch_ms": 21.290650009177625,
+      "p95_batch_ms": 23.507694981526583
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "median_batch_ms": 36.75964998546988,
+      "p95_batch_ms": 38.21057002060115
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "median_batch_ms": 34.88890005974099,
+      "p95_batch_ms": 36.154219950549304
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "median_batch_ms": 34.29965005489066,
+      "p95_batch_ms": 35.834039974724874
+    }
+  ],
+  "measurements": [
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 0,
+      "batch_ms": 15.32290002796799
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 0,
+      "batch_ms": 14.114200021140277
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 0,
+      "batch_ms": 14.342700014822185
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 1,
+      "batch_ms": 14.50039993505925
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 1,
+      "batch_ms": 14.878599904477596
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 1,
+      "batch_ms": 13.979499926790595
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 2,
+      "batch_ms": 15.68409998435527
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 2,
+      "batch_ms": 15.837899991311133
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 2,
+      "batch_ms": 14.35219997074455
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 3,
+      "batch_ms": 15.305800014175475
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 3,
+      "batch_ms": 15.751800034195185
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 3,
+      "batch_ms": 15.417100046761334
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 4,
+      "batch_ms": 15.079200034961104
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 4,
+      "batch_ms": 15.744299977086484
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 4,
+      "batch_ms": 14.491299982182682
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 5,
+      "batch_ms": 14.326100004836917
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 5,
+      "batch_ms": 15.713599976152182
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 5,
+      "batch_ms": 14.647000003606081
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 6,
+      "batch_ms": 14.68580006621778
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 6,
+      "batch_ms": 14.741600025445223
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 6,
+      "batch_ms": 14.336599968373775
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 7,
+      "batch_ms": 15.77040005940944
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 7,
+      "batch_ms": 13.916600029915571
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 7,
+      "batch_ms": 16.224700026214123
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 8,
+      "batch_ms": 16.948899952694774
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 8,
+      "batch_ms": 15.485800104215741
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 8,
+      "batch_ms": 14.649500022642314
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 9,
+      "batch_ms": 14.303899952210486
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 9,
+      "batch_ms": 16.911600017920136
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 9,
+      "batch_ms": 13.540499960072339
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 10,
+      "batch_ms": 15.575799974612892
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 10,
+      "batch_ms": 14.865800039842725
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 10,
+      "batch_ms": 15.16880001872778
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 11,
+      "batch_ms": 14.456900069490075
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 11,
+      "batch_ms": 14.333599945530295
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 11,
+      "batch_ms": 16.46529999561608
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 12,
+      "batch_ms": 16.23069995548576
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 12,
+      "batch_ms": 16.73340005800128
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 12,
+      "batch_ms": 14.426499954424798
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 13,
+      "batch_ms": 14.951299992389977
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 13,
+      "batch_ms": 14.54060000833124
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 13,
+      "batch_ms": 14.675099984742701
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 14,
+      "batch_ms": 15.424299985170364
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 14,
+      "batch_ms": 14.503900078125298
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 14,
+      "batch_ms": 15.93170000705868
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 15,
+      "batch_ms": 16.221400001086295
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 15,
+      "batch_ms": 16.432699980214238
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 15,
+      "batch_ms": 16.675099963322282
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 16,
+      "batch_ms": 15.591599978506565
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 16,
+      "batch_ms": 17.429900006391108
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 16,
+      "batch_ms": 15.390999964438379
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 17,
+      "batch_ms": 15.515899984166026
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 17,
+      "batch_ms": 36.61030007060617
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 17,
+      "batch_ms": 18.356399959884584
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 18,
+      "batch_ms": 16.878300113603473
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 18,
+      "batch_ms": 15.803600079379976
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 18,
+      "batch_ms": 18.003599951043725
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 19,
+      "batch_ms": 16.2283000536263
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 19,
+      "batch_ms": 15.790599980391562
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 19,
+      "batch_ms": 17.001900007016957
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 20,
+      "batch_ms": 16.456599929369986
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 20,
+      "batch_ms": 16.439099912531674
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 20,
+      "batch_ms": 16.931099933572114
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 21,
+      "batch_ms": 17.618499929085374
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 21,
+      "batch_ms": 17.122599994763732
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 21,
+      "batch_ms": 16.42500003799796
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 22,
+      "batch_ms": 16.45620004273951
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 22,
+      "batch_ms": 16.31400000769645
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 22,
+      "batch_ms": 16.716400044970214
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 23,
+      "batch_ms": 16.596200061030686
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 23,
+      "batch_ms": 16.0531000001356
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 23,
+      "batch_ms": 15.039299963973463
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 24,
+      "batch_ms": 15.406899969093502
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 24,
+      "batch_ms": 13.970599975436926
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 24,
+      "batch_ms": 15.223000082187355
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 25,
+      "batch_ms": 14.341400004923344
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 25,
+      "batch_ms": 16.791900037787855
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 25,
+      "batch_ms": 14.938300009816885
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 26,
+      "batch_ms": 13.958499999716878
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 26,
+      "batch_ms": 15.77030005864799
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 26,
+      "batch_ms": 15.558999963104725
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 27,
+      "batch_ms": 14.896700042299926
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 27,
+      "batch_ms": 14.22810007352382
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 27,
+      "batch_ms": 15.079100034199655
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 28,
+      "batch_ms": 14.845199999399483
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 28,
+      "batch_ms": 16.08119998127222
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 28,
+      "batch_ms": 15.06169990170747
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 29,
+      "batch_ms": 15.745599986985326
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 29,
+      "batch_ms": 15.604899963364005
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 29,
+      "batch_ms": 13.998600072227418
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 30,
+      "batch_ms": 15.945399994961917
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 30,
+      "batch_ms": 14.92119999602437
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 30,
+      "batch_ms": 14.65480006299913
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 31,
+      "batch_ms": 15.05759998690337
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 31,
+      "batch_ms": 15.835699974559247
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 31,
+      "batch_ms": 14.536299975588918
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 32,
+      "batch_ms": 14.053600025363266
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 32,
+      "batch_ms": 15.778000000864267
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 32,
+      "batch_ms": 14.684900059364736
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 33,
+      "batch_ms": 15.737999929115176
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 33,
+      "batch_ms": 14.68409993685782
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 33,
+      "batch_ms": 16.51649991981685
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 34,
+      "batch_ms": 16.109200078062713
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 34,
+      "batch_ms": 15.045500011183321
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 34,
+      "batch_ms": 14.725900022312999
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 35,
+      "batch_ms": 14.423800050280988
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 35,
+      "batch_ms": 15.880999970249832
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 35,
+      "batch_ms": 16.433700104244053
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 36,
+      "batch_ms": 15.479400055482984
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 36,
+      "batch_ms": 15.907800057902932
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 36,
+      "batch_ms": 15.12140000704676
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 37,
+      "batch_ms": 16.84880000539124
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 37,
+      "batch_ms": 14.210999943315983
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 37,
+      "batch_ms": 15.244000009261072
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 38,
+      "batch_ms": 15.430499915964901
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 38,
+      "batch_ms": 15.195599989965558
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 38,
+      "batch_ms": 15.667499974370003
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 39,
+      "batch_ms": 14.758000033907592
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 39,
+      "batch_ms": 14.164100051857531
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 1,
+      "repeat": 39,
+      "batch_ms": 15.907900058664382
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 0,
+      "batch_ms": 27.79780002310872
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 0,
+      "batch_ms": 26.649999897927046
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 0,
+      "batch_ms": 26.799599989317358
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 1,
+      "batch_ms": 31.235900009050965
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 1,
+      "batch_ms": 33.287799917161465
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 1,
+      "batch_ms": 29.62909999769181
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 2,
+      "batch_ms": 28.10460003092885
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 2,
+      "batch_ms": 29.35769991017878
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 2,
+      "batch_ms": 26.740600005723536
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 3,
+      "batch_ms": 28.204899979755282
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 3,
+      "batch_ms": 26.09689999371767
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 3,
+      "batch_ms": 24.936400004662573
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 4,
+      "batch_ms": 25.46000003349036
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 4,
+      "batch_ms": 26.009200024418533
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 4,
+      "batch_ms": 27.256399975158274
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 5,
+      "batch_ms": 28.391700005158782
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 5,
+      "batch_ms": 26.586499996483326
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 5,
+      "batch_ms": 25.466900086030364
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 6,
+      "batch_ms": 26.17860003374517
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 6,
+      "batch_ms": 25.22149996366352
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 6,
+      "batch_ms": 27.457899996079504
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 7,
+      "batch_ms": 28.462699963711202
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 7,
+      "batch_ms": 25.610299897380173
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 7,
+      "batch_ms": 26.46419999655336
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 8,
+      "batch_ms": 27.559999958612025
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 8,
+      "batch_ms": 25.282499962486327
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 8,
+      "batch_ms": 25.78549995087087
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 9,
+      "batch_ms": 28.579499921761453
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 9,
+      "batch_ms": 26.162500027567148
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 9,
+      "batch_ms": 25.741000077687204
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 10,
+      "batch_ms": 25.93710005749017
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 10,
+      "batch_ms": 27.68980001565069
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 10,
+      "batch_ms": 26.146900025196373
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 11,
+      "batch_ms": 25.838000001385808
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 11,
+      "batch_ms": 25.39460000116378
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 11,
+      "batch_ms": 27.52840006724
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 12,
+      "batch_ms": 28.112799976952374
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 12,
+      "batch_ms": 28.988100006245077
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 12,
+      "batch_ms": 26.537800091318786
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 13,
+      "batch_ms": 27.321800007484853
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 13,
+      "batch_ms": 27.245700010098517
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 13,
+      "batch_ms": 29.167399974539876
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 14,
+      "batch_ms": 27.948300004936755
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 14,
+      "batch_ms": 26.385600096546113
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 14,
+      "batch_ms": 28.912500012665987
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 15,
+      "batch_ms": 25.9636000264436
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 15,
+      "batch_ms": 28.172899968922138
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 15,
+      "batch_ms": 27.03779994044453
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 16,
+      "batch_ms": 25.543699972331524
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 16,
+      "batch_ms": 25.60799999628216
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 16,
+      "batch_ms": 27.835299959406257
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 17,
+      "batch_ms": 28.645000071264803
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 17,
+      "batch_ms": 25.859499932266772
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 17,
+      "batch_ms": 26.347699924372137
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 18,
+      "batch_ms": 25.23030003067106
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 18,
+      "batch_ms": 25.538999936543405
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 18,
+      "batch_ms": 27.802699944004416
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 19,
+      "batch_ms": 28.175199986435473
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 19,
+      "batch_ms": 28.52849999908358
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 19,
+      "batch_ms": 25.12660005595535
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 20,
+      "batch_ms": 24.547599954530597
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 20,
+      "batch_ms": 27.159499935805798
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 20,
+      "batch_ms": 26.361900032497942
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 21,
+      "batch_ms": 25.121200014837086
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 21,
+      "batch_ms": 27.358599938452244
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 21,
+      "batch_ms": 27.822299976833165
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 22,
+      "batch_ms": 25.989600108005106
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 22,
+      "batch_ms": 27.16820000205189
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 22,
+      "batch_ms": 25.624899892136455
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 23,
+      "batch_ms": 25.249300058931112
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 23,
+      "batch_ms": 27.525499928742647
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 23,
+      "batch_ms": 26.925600017420948
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 24,
+      "batch_ms": 25.96680005080998
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 24,
+      "batch_ms": 27.810300001874566
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 24,
+      "batch_ms": 28.325999970547855
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 25,
+      "batch_ms": 27.54129993263632
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 25,
+      "batch_ms": 29.76259996648878
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 25,
+      "batch_ms": 26.917100069113076
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 26,
+      "batch_ms": 25.887100026011467
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 26,
+      "batch_ms": 27.124700020067394
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 26,
+      "batch_ms": 28.412100044079125
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 27,
+      "batch_ms": 26.43470000475645
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 27,
+      "batch_ms": 26.918799965642393
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 27,
+      "batch_ms": 28.327099978923798
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 28,
+      "batch_ms": 28.702600044198334
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 28,
+      "batch_ms": 25.598700041882694
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 28,
+      "batch_ms": 26.204199995845556
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 29,
+      "batch_ms": 28.43939990270883
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 29,
+      "batch_ms": 26.294999988749623
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 29,
+      "batch_ms": 25.152900023385882
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 30,
+      "batch_ms": 26.82310005184263
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 30,
+      "batch_ms": 27.706699911504984
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 30,
+      "batch_ms": 25.190699961967766
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 31,
+      "batch_ms": 27.94020005967468
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 31,
+      "batch_ms": 25.69390006829053
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 31,
+      "batch_ms": 25.85410000756383
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 32,
+      "batch_ms": 27.51169994007796
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 32,
+      "batch_ms": 25.744599988684058
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 32,
+      "batch_ms": 24.928600061684847
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 33,
+      "batch_ms": 25.670600007288158
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 33,
+      "batch_ms": 25.748300016857684
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 33,
+      "batch_ms": 27.40540006197989
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 34,
+      "batch_ms": 25.134199997410178
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 34,
+      "batch_ms": 28.004199964925647
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 34,
+      "batch_ms": 26.200899970717728
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 35,
+      "batch_ms": 25.118399993516505
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 35,
+      "batch_ms": 25.93809994868934
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 35,
+      "batch_ms": 27.710899943485856
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 36,
+      "batch_ms": 26.15920000243932
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 36,
+      "batch_ms": 28.574600000865757
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 36,
+      "batch_ms": 25.9327000239864
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 37,
+      "batch_ms": 28.864199994131923
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 37,
+      "batch_ms": 27.23180002067238
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 37,
+      "batch_ms": 27.17130002565682
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 38,
+      "batch_ms": 26.944000041112304
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 38,
+      "batch_ms": 28.07180001400411
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 38,
+      "batch_ms": 25.80209996085614
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 39,
+      "batch_ms": 26.88829996623099
+    },
+    {
+      "architecture": "mqa",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 39,
+      "batch_ms": 25.813100044615567
+    },
+    {
+      "architecture": "mha",
+      "scope": "frmcm",
+      "batch_size": 8,
+      "repeat": 39,
+      "batch_ms": 28.08219997677952
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 0,
+      "batch_ms": 22.114200051873922
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 0,
+      "batch_ms": 23.169899941422045
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 0,
+      "batch_ms": 21.621600026264787
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 1,
+      "batch_ms": 20.854500005953014
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 1,
+      "batch_ms": 21.312099997885525
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 1,
+      "batch_ms": 20.886600017547607
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 2,
+      "batch_ms": 20.150399999693036
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 2,
+      "batch_ms": 23.036399972625077
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 2,
+      "batch_ms": 19.94509994983673
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 3,
+      "batch_ms": 21.19999995920807
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 3,
+      "batch_ms": 21.737699978984892
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 3,
+      "batch_ms": 23.415900068357587
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 4,
+      "batch_ms": 24.589099921286106
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 4,
+      "batch_ms": 20.786499953828752
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 4,
+      "batch_ms": 20.402700058184564
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 5,
+      "batch_ms": 21.928199916146696
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 5,
+      "batch_ms": 22.294500027783215
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 5,
+      "batch_ms": 20.614500041119754
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 6,
+      "batch_ms": 22.100800066255033
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 6,
+      "batch_ms": 21.21809998061508
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 6,
+      "batch_ms": 20.299699972383678
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 7,
+      "batch_ms": 22.262900019995868
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 7,
+      "batch_ms": 20.590099971741438
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 7,
+      "batch_ms": 22.25189993623644
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 8,
+      "batch_ms": 21.463399985805154
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 8,
+      "batch_ms": 25.423499988391995
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 8,
+      "batch_ms": 22.34699996188283
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 9,
+      "batch_ms": 21.078199963085353
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 9,
+      "batch_ms": 21.456799935549498
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 9,
+      "batch_ms": 19.820300047285855
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 10,
+      "batch_ms": 22.906000027433038
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 10,
+      "batch_ms": 20.183500018902123
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 10,
+      "batch_ms": 22.36609999090433
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 11,
+      "batch_ms": 20.392299978993833
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 11,
+      "batch_ms": 20.646399934776127
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 11,
+      "batch_ms": 22.442399989813566
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 12,
+      "batch_ms": 20.471700001507998
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 12,
+      "batch_ms": 22.160100052133203
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 12,
+      "batch_ms": 21.014399942941964
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 13,
+      "batch_ms": 20.12180001474917
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 13,
+      "batch_ms": 23.928700014948845
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 13,
+      "batch_ms": 23.4803999774158
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 14,
+      "batch_ms": 21.59599994774908
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 14,
+      "batch_ms": 21.668799920007586
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 14,
+      "batch_ms": 23.188999970443547
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 15,
+      "batch_ms": 22.369700018316507
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 15,
+      "batch_ms": 23.312699981033802
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 15,
+      "batch_ms": 21.80019998922944
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 16,
+      "batch_ms": 20.473900018259883
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 16,
+      "batch_ms": 21.579400054179132
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 16,
+      "batch_ms": 20.06700006313622
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 17,
+      "batch_ms": 19.799900008365512
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 17,
+      "batch_ms": 21.645599976181984
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 17,
+      "batch_ms": 19.553599995560944
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 18,
+      "batch_ms": 20.19409998320043
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 18,
+      "batch_ms": 21.41210006084293
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 18,
+      "batch_ms": 20.62399999704212
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 19,
+      "batch_ms": 20.02249995712191
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 19,
+      "batch_ms": 22.03889994416386
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 19,
+      "batch_ms": 22.10689999628812
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 20,
+      "batch_ms": 22.786900051869452
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 20,
+      "batch_ms": 23.059500032104552
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 20,
+      "batch_ms": 23.40159995947033
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 21,
+      "batch_ms": 24.169999989680946
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 21,
+      "batch_ms": 22.427600109949708
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 21,
+      "batch_ms": 22.402200032956898
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 22,
+      "batch_ms": 23.30740005709231
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 22,
+      "batch_ms": 21.151200053282082
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 22,
+      "batch_ms": 21.250299992971122
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 23,
+      "batch_ms": 20.351699902676046
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 23,
+      "batch_ms": 20.275899907574058
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 23,
+      "batch_ms": 21.871699951589108
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 24,
+      "batch_ms": 27.213299996219575
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 24,
+      "batch_ms": 22.892800043337047
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 24,
+      "batch_ms": 21.36320003774017
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 25,
+      "batch_ms": 20.386199932545424
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 25,
+      "batch_ms": 21.92180010024458
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 25,
+      "batch_ms": 22.041199961677194
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 26,
+      "batch_ms": 20.24340000934899
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 26,
+      "batch_ms": 21.065899985842407
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 26,
+      "batch_ms": 21.41529996879399
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 27,
+      "batch_ms": 21.023600012995303
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 27,
+      "batch_ms": 22.69220002926886
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 27,
+      "batch_ms": 21.58250007778406
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 28,
+      "batch_ms": 20.039200084283948
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 28,
+      "batch_ms": 20.983300055377185
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 28,
+      "batch_ms": 21.71150001231581
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 29,
+      "batch_ms": 20.919799921102822
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 29,
+      "batch_ms": 21.649900008924305
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 29,
+      "batch_ms": 20.56009997613728
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 30,
+      "batch_ms": 22.357000038027763
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 30,
+      "batch_ms": 20.69509995635599
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 30,
+      "batch_ms": 20.60589997563511
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 31,
+      "batch_ms": 21.412399946711957
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 31,
+      "batch_ms": 21.931299939751625
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 31,
+      "batch_ms": 20.540400058962405
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 32,
+      "batch_ms": 21.17209997959435
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 32,
+      "batch_ms": 22.86859997548163
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 32,
+      "batch_ms": 22.122099995613098
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 33,
+      "batch_ms": 22.433299920521677
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 33,
+      "batch_ms": 20.48439998179674
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 33,
+      "batch_ms": 21.66239998769015
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 34,
+      "batch_ms": 22.070399951189756
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 34,
+      "batch_ms": 21.093999966979027
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 34,
+      "batch_ms": 21.574600017629564
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 35,
+      "batch_ms": 21.35259995702654
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 35,
+      "batch_ms": 21.85969997663051
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 35,
+      "batch_ms": 21.562300040386617
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 36,
+      "batch_ms": 20.43849998153746
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 36,
+      "batch_ms": 22.08939997944981
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 36,
+      "batch_ms": 22.005900042131543
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 37,
+      "batch_ms": 29.71819997765124
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 37,
+      "batch_ms": 27.378999977372587
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 37,
+      "batch_ms": 25.00959997996688
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 38,
+      "batch_ms": 20.678299944847822
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 38,
+      "batch_ms": 21.33669995237142
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 38,
+      "batch_ms": 20.297300070524216
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 39,
+      "batch_ms": 22.79289998114109
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 39,
+      "batch_ms": 24.026300059631467
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 1,
+      "repeat": 39,
+      "batch_ms": 22.77649997267872
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 0,
+      "batch_ms": 37.03150001820177
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 0,
+      "batch_ms": 36.723900004290044
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 0,
+      "batch_ms": 33.47699996083975
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 1,
+      "batch_ms": 32.96420001424849
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 1,
+      "batch_ms": 36.08590003568679
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 1,
+      "batch_ms": 34.76750000845641
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 2,
+      "batch_ms": 34.25729996524751
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 2,
+      "batch_ms": 35.759399994276464
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 2,
+      "batch_ms": 34.709000028669834
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 3,
+      "batch_ms": 36.88010002952069
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 3,
+      "batch_ms": 34.63970008306205
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 3,
+      "batch_ms": 33.6248999228701
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 4,
+      "batch_ms": 33.24419993441552
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 4,
+      "batch_ms": 34.8119999980554
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 4,
+      "batch_ms": 36.16500005591661
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 5,
+      "batch_ms": 36.154999979771674
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 5,
+      "batch_ms": 35.25500011164695
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 5,
+      "batch_ms": 34.396200091578066
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 6,
+      "batch_ms": 34.37499993015081
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 6,
+      "batch_ms": 32.942900084890425
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 6,
+      "batch_ms": 36.815600004047155
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 7,
+      "batch_ms": 38.24230004101992
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 7,
+      "batch_ms": 35.767000052146614
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 7,
+      "batch_ms": 35.724899964407086
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 8,
+      "batch_ms": 37.33949991874397
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 8,
+      "batch_ms": 36.143100005574524
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 8,
+      "batch_ms": 35.906000062823296
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 9,
+      "batch_ms": 37.231699912808836
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 9,
+      "batch_ms": 35.43950000312179
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 9,
+      "batch_ms": 33.9791999431327
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 10,
+      "batch_ms": 33.71440002229065
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 10,
+      "batch_ms": 36.375600029714406
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 10,
+      "batch_ms": 34.76439998485148
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 11,
+      "batch_ms": 33.95700000692159
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 11,
+      "batch_ms": 35.21060000639409
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 11,
+      "batch_ms": 36.990800057537854
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 12,
+      "batch_ms": 34.11720006261021
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 12,
+      "batch_ms": 36.18059994187206
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 12,
+      "batch_ms": 34.766500000841916
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 13,
+      "batch_ms": 35.08860000874847
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 13,
+      "batch_ms": 34.05040001962334
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 13,
+      "batch_ms": 35.91550001874566
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 14,
+      "batch_ms": 36.1511999508366
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 14,
+      "batch_ms": 33.97440002299845
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 14,
+      "batch_ms": 36.047999979928136
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 15,
+      "batch_ms": 33.628699951805174
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 15,
+      "batch_ms": 35.91400000732392
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 15,
+      "batch_ms": 36.01319994777441
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 16,
+      "batch_ms": 34.39970000181347
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 16,
+      "batch_ms": 34.56870000809431
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 16,
+      "batch_ms": 37.41550003178418
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 17,
+      "batch_ms": 38.61379995942116
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 17,
+      "batch_ms": 35.833499976433814
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 17,
+      "batch_ms": 35.62059998512268
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 18,
+      "batch_ms": 34.56429997459054
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 18,
+      "batch_ms": 34.30609998758882
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 18,
+      "batch_ms": 37.48249995987862
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 19,
+      "batch_ms": 37.718000006861985
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 19,
+      "batch_ms": 35.62810004223138
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 19,
+      "batch_ms": 33.904799958691
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 20,
+      "batch_ms": 33.43150008004159
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 20,
+      "batch_ms": 36.546100047416985
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 20,
+      "batch_ms": 34.9437000695616
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 21,
+      "batch_ms": 34.15870002936572
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 21,
+      "batch_ms": 36.605200031772256
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 21,
+      "batch_ms": 35.49040004145354
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 22,
+      "batch_ms": 34.771200036630034
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 22,
+      "batch_ms": 36.486699944362044
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 22,
+      "batch_ms": 33.53330004028976
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 23,
+      "batch_ms": 32.93899993877858
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 23,
+      "batch_ms": 36.31999995559454
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 23,
+      "batch_ms": 34.36559997498989
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 24,
+      "batch_ms": 33.88730005826801
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 24,
+      "batch_ms": 36.86089999973774
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 24,
+      "batch_ms": 35.78240005299449
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 25,
+      "batch_ms": 34.73569999914616
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 25,
+      "batch_ms": 36.670400062575936
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 25,
+      "batch_ms": 35.10810004081577
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 26,
+      "batch_ms": 35.43130005709827
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 26,
+      "batch_ms": 35.83059995435178
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 26,
+      "batch_ms": 36.985900020226836
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 27,
+      "batch_ms": 34.69889995176345
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 27,
+      "batch_ms": 34.97360006440431
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 27,
+      "batch_ms": 38.024399895220995
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 28,
+      "batch_ms": 37.79289999511093
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 28,
+      "batch_ms": 35.06969998124987
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 28,
+      "batch_ms": 34.680800046771765
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 29,
+      "batch_ms": 36.07430006377399
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 29,
+      "batch_ms": 36.21159994509071
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 29,
+      "batch_ms": 34.63860007468611
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 30,
+      "batch_ms": 35.53879994433373
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 30,
+      "batch_ms": 35.89459997601807
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 30,
+      "batch_ms": 35.31059995293617
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 31,
+      "batch_ms": 36.7036999668926
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 31,
+      "batch_ms": 34.36040005180985
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 31,
+      "batch_ms": 34.7532999003306
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 32,
+      "batch_ms": 36.059999954886734
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 32,
+      "batch_ms": 35.25480011012405
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 32,
+      "batch_ms": 33.53549994062632
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 33,
+      "batch_ms": 34.4186999136582
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 33,
+      "batch_ms": 33.94229989498854
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 33,
+      "batch_ms": 36.691299988888204
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 34,
+      "batch_ms": 34.19710008893162
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 34,
+      "batch_ms": 36.122299963608384
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 34,
+      "batch_ms": 35.54830001667142
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 35,
+      "batch_ms": 34.55580002628267
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 35,
+      "batch_ms": 34.58039998076856
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 35,
+      "batch_ms": 36.852600052952766
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 36,
+      "batch_ms": 35.32239992637187
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 36,
+      "batch_ms": 38.20890001952648
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 36,
+      "batch_ms": 35.84429994225502
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 37,
+      "batch_ms": 37.286799983121455
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 37,
+      "batch_ms": 34.23890005797148
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 37,
+      "batch_ms": 34.412399982102215
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 38,
+      "batch_ms": 35.50370002631098
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 38,
+      "batch_ms": 37.07949991803616
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 38,
+      "batch_ms": 34.21729989349842
+    },
+    {
+      "architecture": "sp_mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 39,
+      "batch_ms": 34.83410004992038
+    },
+    {
+      "architecture": "mqa",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 39,
+      "batch_ms": 34.108599997125566
+    },
+    {
+      "architecture": "mha",
+      "scope": "receiver",
+      "batch_size": 8,
+      "repeat": 39,
+      "batch_ms": 37.03549993224442
+    }
+  ],
+  "warmup": 10,
+  "repeats": 40,
+  "precision": "FP32",
+  "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+  "excludes": "PHY simulation, initial upload, disk I/O, LDPC decode"
+}

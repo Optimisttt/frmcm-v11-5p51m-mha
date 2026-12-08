@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "parameters": 4509712,
+  "main_matrix_macs": 1244407296,
+  "blocks_replaced": 12,
+  "head_scalars": 144,
+  "head_scalar_max_abs_gradient": {
+    "Wq_scale": 0.0004031452117487788,
+    "Wk_scale": 0.00040314518264494836,
+    "Wv_scale": 0.0003521040780469775
+  },
+  "copied_tensors_exact": 150,
+  "input_output": [
+    "B",
+    1,
+    8,
+    1,
+    4,
+    14,
+    60
+  ],
+  "finite_forward_backward": true,
+  "strict_reload_bitwise_equal": true,
+  "source_sha256": "115e146f3e25d40c4d9ae9de92c9554ac617d4aa74643ae98e46e8b5b0dab526",
+  "init_sha256": "1061da13c4325e3732a38b9642cc5db66bdc4ca1c740d0b42b700db311f98892"
+}

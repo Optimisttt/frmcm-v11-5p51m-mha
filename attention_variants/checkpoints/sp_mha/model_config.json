@@ -1,0 +1,55 @@
+{
+  "architecture": "FRMCM-5p51m-SP-MHA-postnorm",
+  "version": 1,
+  "embed_dim": 192,
+  "depth": 12,
+  "num_heads": 4,
+  "head_dim": 48,
+  "ffn_hidden_dim_actual": 492,
+  "ffn_type": "original three-matrix SwiGLU; explicit intermediate width",
+  "ffn_width_policy": "492 explicitly; bypass legacy rounding to a multiple of 256",
+  "attention": "Separate shared Q/K/V projections; one scalar per head and projection",
+  "qkv_bias": true,
+  "qk_norm": true,
+  "rff": true,
+  "num_rfs_per_block": 96,
+  "patch_size": [
+    16,
+    8
+  ],
+  "embed_input_features": 256,
+  "tokens_excluding_cls": 224,
+  "tokens_including_cls": 225,
+  "cls_token": true,
+  "is_mask": false,
+  "residual_scale": 0.05,
+  "core_grid": {
+    "Nf": 64,
+    "Na": 32,
+    "Ns": 14,
+    "channels": 2
+  },
+  "external_effective_subcarriers": 60,
+  "frequency_adapter": "right-zero-pad 60 to 64, crop reconstruction back to 60",
+  "input_shape": [
+    "B",
+    1,
+    8,
+    1,
+    4,
+    14,
+    60
+  ],
+  "output_shape": [
+    "B",
+    1,
+    8,
+    1,
+    4,
+    14,
+    60
+  ],
+  "parameter_dtype": "float32",
+  "channel_tensor_dtype": "complex64",
+  "expected_parameters": 4509712
+}

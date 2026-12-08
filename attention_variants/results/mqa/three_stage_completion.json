@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "trained_steps": {
+    "stage1": 6000,
+    "stage2": 8000,
+    "stage3": 8000
+  },
+  "selected_steps": {
+    "stage1": 6000,
+    "stage2": 8000,
+    "stage3": 8000
+  },
+  "parameters": 4843072,
+  "main_matrix_macs": 1319056896,
+  "stage1_initial_mean_log_nmse": -3.369610907534074,
+  "stage1_selected_mean_log_nmse": -8.83398033284246,
+  "stage3_validation_bce": 0.25009524892141793,
+  "source_checkpoint_unchanged": true,
+  "teacher_used": false,
+  "quantization": false,
+  "test_pool_opened": false,
+  "raw_fp32_export": "frmcm_mqa_trained_fp32_state_dict.pt",
+  "raw_fp32_export_bytes": 19441110,
+  "checkpoint_sha256": {
+    "frmcm_mqa_init_fp32_state_dict.pt": "b9439446d6ae46567f09516df0512a2c38b75cb30caf7e6e5085664f4f0ce473",
+    "frmcm_best.pt": "bbed17001a7ee8755891c3f03700ba013795e11d94fcefd1952450527897028a",
+    "receiver_best.pt": "d90420358ca3f74be8c640daa9bfd04d88f7cad46388154205e7751ec8cfd600",
+    "backend_best.pt": "9cd6e5d1c36fba6d447f8d92c25fe28bb768cdd420eb0ef58de5ab2414f89808",
+    "frmcm_mqa_trained_fp32_state_dict.pt": "3182c98a7fa95b86026553df2e7dd85f5a7af635b44b214468b6bfc08522f705"
+  },
+  "seconds_this_invocation": 2156.1424191000406
+}

@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "parameters": 4843072,
+  "main_matrix_macs": 1319056896,
+  "blocks_replaced": 12,
+  "query_heads_per_block": 4,
+  "kv_heads_per_block": 1,
+  "all_query_weights_and_biases_copied_exactly": true,
+  "q_k_v_max_abs_gradient": [
+    0.0015807115705683827,
+    0.0020289330277591944,
+    0.0005355095490813255
+  ],
+  "copied_tensors_exact": 150,
+  "finite_forward_backward": true,
+  "strict_reload_bitwise_equal": true,
+  "repeated_kv_mha_equivalence_max_abs_error": 0.0,
+  "source_sha256": "115e146f3e25d40c4d9ae9de92c9554ac617d4aa74643ae98e46e8b5b0dab526",
+  "init_sha256": "b9439446d6ae46567f09516df0512a2c38b75cb30caf7e6e5085664f4f0ce473"
+}
